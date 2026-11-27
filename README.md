@@ -103,7 +103,7 @@ The Win11.7z is divided into 3 parts. Therefore, do not be irritated if several 
 
 Go in the VNC Viewer, click the + and enter :1 in the first line. Leave the second blank and tap "ok". In "picture quality" select "high" otherwise Windroid 11 will only appear in 256 colors! Go back to termux, if not already complete. <br>
 <br>
-After the completed installation go back to VNC Viewer and press "Connect".  Disable "warn me every time" then press "Ok", enter the password 123456 and confirm.
+After the completed installation go back to VNC Viewer and press "Connect". Disable "warn me every time" then press "Ok", enter the password 123456 and confirm.
 Complete.
 You are viewing Windroid 11!
 
@@ -127,6 +127,20 @@ happened when you open Steam, try:
 apt install box64-android=0.2.3+20230603.4f1cefe-1
 ```
 in termux Windroid 11.
+
+#### If Windroid 11 say that port 59001 is already in use
+open a new session (swipe from left to right in Termux and click NEW SESSION).
+Copy/Paste:
+```
+pkg i nano
+nano ./Win11
+```
+and change 59001 to 59002. Then press CTRL in Termux and c and then y on the keyboard. Now 
+```
+chmod +x ./Win11
+./Win11
+```
+Change the port in VNC Viewer to :2 or if you are using an app version other than 3.8.0 then: localhost:59002
 
 ## Documentation
 
@@ -212,11 +226,11 @@ find the python file and run it:
 ```
 python3 /path/to/file
 ```
-#### Questions and problems
+## Questions and problems
 
-If you have any questions you can ask the [Windroid 11 chatbot](https://poe.com/Windroid_11) fed the documentation of this repo based on Claude 3.7. Or you can use the pre-installed [Shell-GPT](https://github.com/TheR1D/shell_gpt) with which you can have your questions answered directly in Termux by ChatGPT or GPT-4. For this you first have to enter an OpenAI key without spaces directly after the = sign in Windroid 11 in the file /ubuntu-fs/root/.config/shell_gpt/.sgptrc.  You can get that at [OpenAI](https://platform.openai.com/account/api-keys).
+You can try [Screen Operator.apk](https://github.com/Android-PowerUser/Screen_Operator/). This is a AI agent to operate Termux and your screen and can also make inputs and solve problems independently.
 
-You can have problems solved automatically with Open Manus. Open Manus is an AI agent for terminals that automatically recognizes the content and makes inputs until the task is completed. As of approximately April 2025, this only works in Linux distributions like Windroid 11 (not tested), unfortunately not directly in Termux. If the installation is too complicated for you, you can try [Screen Operator.apk](https://github.com/Android-PowerUser/Screen_Operator/). It is trained to operate Termux and can also make inputs and solve problems independently.
+If you have any questions you can ask the [Windroid 11 chatbot](https://poe.com/Windroid_11) fed the documentation of this repo based on Claude 3.7. Or you can use the pre-installed [Shell-GPT](https://github.com/TheR1D/shell_gpt) with which you can have your questions answered directly in Termux by ChatGPT or GPT-4. For this you first have to enter an OpenAI key without spaces directly after the = sign in Windroid 11 in the file /ubuntu-fs/root/.config/shell_gpt/.sgptrc. You can get that at [OpenAI](https://platform.openai.com/account/api-keys).
 
 #### Contribute
 
