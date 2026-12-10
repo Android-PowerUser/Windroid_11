@@ -4,6 +4,8 @@
 
 ![](https://img.shields.io/github/downloads/Android-PowerUser/Windroid_11/total.svg?label=Windroid%2011%20Downloads)
 
+## There are real Windows 11 smartphones at [nolimits](https://nolimits-smartphones.bigcartel.com/)
+
 ## Goals of Windroid 11
 
 ##### No Root access necessary
@@ -254,4 +256,5 @@ In this OS @ptitSeb's Box64/Box86 was used.
 Icons by @yeyushengfan258
 
 ##### Other
+
 [Screen Operator](https://github.com/Android-PowerUser/Screen_Operator/) is an Android app that automatically operate the Screen with AI.
